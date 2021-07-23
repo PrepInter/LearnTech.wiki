@@ -31,4 +31,11 @@ Serverless?
 If not using cloud, then what?
 > Website self hosting!...
 
+Why should I care about cloud?
+> Use any application like gmail, Cinema or anything, we are touching the cloud
+
+> You will be irrelevant in industry without cloud
+
+What impact does the cloud have on business? 
+> 
 
