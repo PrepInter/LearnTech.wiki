@@ -1,0 +1,34 @@
+# ACG - Introduction to Cloud Computing
+
+## Introduction to Cloud Computing
+
+What is cloud? 
+> Accessing somebody else system
+
+Origin of the cloud? 
+> Electricity as service, same for computer resources
+
+Different cloud vendors
+> Amazon - 90%
+
+> Microsoft Azure - 5%
+
+> Google, IBM, & Alibaba
+
+How did Cloud come about? 
+> Server in local machine
+
+> Moved to data center
+
+> Supporting applications and services
+
+What's a server
+> Computer accessing using remote
+
+Serverless?
+> Which runs my code without worrying about server
+
+If not using cloud, then what?
+> Website self hosting!...
+
+
