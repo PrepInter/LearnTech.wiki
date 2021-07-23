@@ -1,7 +1,7 @@
 # Topics Covered
 
 ## Novice
-* Introduction to AWS
+* [Introduction to AWS](ACG---Introduction-to-AWS)
 * How to create and sign up for an AWS account
 
 ## Apprentice
