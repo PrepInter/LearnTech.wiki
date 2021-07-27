@@ -37,5 +37,31 @@ Why should I care about cloud?
 > You will be irrelevant in industry without cloud
 
 What impact does the cloud have on business? 
-> 
+> Focusing on business by using technology
 
+IaaS?
+> Infrastructure as a Service. 
+
+PaaS?
+> Platform as a service. 
+
+SaaS?
+> Software as a Service
+
+FaaS?
+> Function as a Service
+
+How secure is the cloud? 
+> Security is more 
+
+Where is the industry heading? 
+> Still large amount yet to come, scalable, instance, pay by minute/second. 
+
+What advantage are there using the cloud? 
+> Big data / Analytics needs compute power. which we can easily rent them here
+
+How can I get started? 
+> Here ;) , AWS is easy to start. 
+
+Can a cloud guru help me? 
+> Take introductory courses. 
