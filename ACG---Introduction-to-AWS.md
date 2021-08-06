@@ -18,6 +18,27 @@
 
 > Pay as you go pricing [Seconds wise, Min 60 seconds, Lambda charges for millisecond of usage from Dec 2020]
 
+### A Brief history of AWS
+
+> Rumour: Released services because of they had something excess
+
+> Researched: Scalable for n of customers. Separated infrastructure - Selling as service - EC2 Launch
+
+> 2006 March - S3
+
+> 2006 July - SQS
+
+> 2006 August - EC2
+
+> 2009 October - RDS
+
+> 2010 December - Route 53
+
+> 2012 January - DynamoDB
+
+> 2015 July - Code Pipeline (DevOps Orchestrator)
+
+> 2020 December - DevOps Guru .....
 
 ## Security and Identity
 
