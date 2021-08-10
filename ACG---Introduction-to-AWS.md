@@ -40,6 +40,16 @@
 
 > 2020 December - DevOps Guru .....
 
+### 10000 Foot of overview
+
+> AWS Console Services high-level
+
+> Compute, Storage, Database, Migration Transfer, Developer Tools, Robotics, Customer Enablement, Blockchain, Satellite, Quantum Technology, Management & Governance, Media Services, Machine Learning, Analytics, Security Identity & Compliance, Front-end web & mobile, AR & VR, Application Integration, AWS Cost Management, Customer Engagement, Business Applications, End user computing, Internet of Things, Game Development & Containers. 
+
+### Regions and Availability Zones
+
+> 
+
 ## Security and Identity
 
 ## Compute
